@@ -1,6 +1,7 @@
 # 讀懂 lean-minilib：Lean 到底證明了什麼？為什麼這樣就算「證明完畢」？
 
 > 這份文件談的是「證明觀」，不是 API 手冊。專案的模組清單與使用方式見 [`README.md`](README.md)。
+> 使用opencode
 
 ---
 
