@@ -84,7 +84,7 @@ const PATHS = {
       "id": "frontend",
       "name": "前端工程師",
       "name_en": "Frontend Developer",
-      "icon": "🎨",
+      "icon": "FE",
       "description": "把設計稿變成可互動的網頁，處理瀏覽器渲染、效能、跨域與即時互動。",
       "highlight": ["DOM", "SSR / CSR", "Debounce / Throttle", "CORS"],
       "term_ids": ["term_042", "term_043", "term_044", "term_045", "term_046", "term_047", "term_013", "term_011", "term_012", "term_017", "term_010", "term_033", "term_019", "term_038", "term_057"]
@@ -93,7 +93,7 @@ const PATHS = {
       "id": "backend",
       "name": "後端工程師",
       "name_en": "Backend Developer",
-      "icon": "⚙️",
+      "icon": "BE",
       "description": "設計 API、資料模型與交易流程，讓服務穩定、可擴充又安全。",
       "highlight": ["RESTful API", "ORM", "ACID", "Message Queue"],
       "term_ids": ["term_012", "term_011", "term_023", "term_048", "term_025", "term_049", "term_024", "term_010", "term_018", "term_040", "term_035", "term_038", "term_028", "term_027", "term_057"]
@@ -102,7 +102,7 @@ const PATHS = {
       "id": "devops",
       "name": "DevOps / 雲端架構師",
       "name_en": "DevOps / Cloud Architect",
-      "icon": "☁️",
+      "icon": "OPS",
       "description": "打造自動化部署與穩定基礎設施，讓服務能擴充、能監控、也能快速救火。",
       "highlight": ["CI/CD", "Containerization (Docker)", "Kubernetes", "Load Balancer"],
       "term_ids": ["term_027", "term_028", "term_029", "term_018", "term_033", "term_034", "term_014", "term_015", "term_010", "term_040", "term_056"]
@@ -111,7 +111,7 @@ const PATHS = {
       "id": "ai-data",
       "name": "AI / 資料工程師",
       "name_en": "AI / Data Engineer",
-      "icon": "🤖",
+      "icon": "AI",
       "description": "建構資料管線與 AI 應用，把模型、向量檢索與產品流程接成可用的服務。",
       "highlight": ["RAG", "Embedding", "Vector DB", "Fine-tuning"],
       "term_ids": ["term_001", "term_003", "term_050", "term_051", "term_002", "term_031", "term_024", "term_010", "term_052"]

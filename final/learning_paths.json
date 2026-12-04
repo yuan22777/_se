@@ -191,7 +191,7 @@
    "id": "frontend",
    "name": "前端工程師",
    "name_en": "Frontend Developer",
-   "icon": "🎨",
+   "icon": "FE",
    "description": "把設計稿變成可互動的網頁，處理瀏覽器渲染、效能、跨域與即時互動。",
    "highlight": [
     "DOM",
@@ -221,7 +221,7 @@
    "id": "backend",
    "name": "後端工程師",
    "name_en": "Backend Developer",
-   "icon": "⚙️",
+   "icon": "BE",
    "description": "設計 API、資料模型與交易流程，讓服務穩定、可擴充又安全。",
    "highlight": [
     "RESTful API",
@@ -251,7 +251,7 @@
    "id": "devops",
    "name": "DevOps / 雲端架構師",
    "name_en": "DevOps / Cloud Architect",
-   "icon": "☁️",
+   "icon": "OPS",
    "description": "打造自動化部署與穩定基礎設施，讓服務能擴充、能監控、也能快速救火。",
    "highlight": [
     "CI/CD",
@@ -277,7 +277,7 @@
    "id": "ai-data",
    "name": "AI / 資料工程師",
    "name_en": "AI / Data Engineer",
-   "icon": "🤖",
+   "icon": "AI",
    "description": "建構資料管線與 AI 應用，把模型、向量檢索與產品流程接成可用的服務。",
    "highlight": [
     "RAG",

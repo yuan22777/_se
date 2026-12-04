@@ -37,7 +37,7 @@
    },
    "one_liner": "RAG 就像是給 AI 一本「開卷考試的參考書」。它不改變 LLM 本身的模型參數，而是在回答前先去搜尋企業內部的資料庫，把相關文件貼給 AI 當作參考答案，藉此解決 AI 亂講話（幻覺）與資料時效性的問題。",
    "versus": {
-    "title": "RAG 🆚 Fine-tuning",
+    "title": "RAG vs Fine-tuning",
     "left_title": "RAG（檢索增強生成）",
     "right_title": "Fine-tuning（微調）",
     "rows": [
@@ -216,7 +216,7 @@
    },
    "one_liner": "Process 就像一間獨立工廠，有自己的廠房、倉庫和資源，倒閉了也不會影響隔壁工廠。",
    "versus": {
-    "title": "Process (進程) 🆚 Thread (線程)",
+    "title": "Process (進程) vs Thread (線程)",
     "left_title": "Process (進程)",
     "right_title": "Thread (線程)",
     "rows": [
@@ -280,7 +280,7 @@
    },
    "one_liner": "Thread 就像同一間工廠裡的多條產線，大家共用廠房和倉庫，動作快但一個產線出事可能拖累全廠。",
    "versus": {
-    "title": "Process (進程) 🆚 Thread (線程)",
+    "title": "Process (進程) vs Thread (線程)",
     "left_title": "Process (進程)",
     "right_title": "Thread (線程)",
     "rows": [
@@ -343,7 +343,7 @@
    },
    "one_liner": "Mutex 就像廁所的門鎖，一次只讓一個人進去，其他人只能在外面排隊等鑰匙。",
    "versus": {
-    "title": "Mutex 🆚 Semaphore",
+    "title": "Mutex vs Semaphore",
     "left_title": "Mutex（互斥鎖）",
     "right_title": "Semaphore（號誌量）",
     "rows": [
@@ -406,7 +406,7 @@
    },
    "one_liner": "Semaphore 就像停車場的剩餘車位燈號，車位滿了就擋住入口，有一台車離開才再放一台進來。",
    "versus": {
-    "title": "Mutex 🆚 Semaphore",
+    "title": "Mutex vs Semaphore",
     "left_title": "Mutex（互斥鎖）",
     "right_title": "Semaphore（號誌量）",
     "rows": [
@@ -704,7 +704,7 @@
    },
    "one_liner": "TCP 就像掛號信，寄出後會確認對方收到，沒收到就重寄，保證資料完整到達。",
    "versus": {
-    "title": "TCP 🆚 UDP",
+    "title": "TCP vs UDP",
     "left_title": "TCP",
     "right_title": "UDP",
     "rows": [
@@ -768,7 +768,7 @@
    },
    "one_liner": "UDP 就像廣播，講出去就不管了，速度快但可能有人沒聽到。",
    "versus": {
-    "title": "TCP 🆚 UDP",
+    "title": "TCP vs UDP",
     "left_title": "TCP",
     "right_title": "UDP",
     "rows": [
@@ -911,7 +911,7 @@
    },
    "one_liner": "Latency 就像你按下服務鈴到服務生出現的時間，越短代表反應越快。",
    "versus": {
-    "title": "Latency 🆚 Throughput",
+    "title": "Latency vs Throughput",
     "left_title": "Latency（延遲）",
     "right_title": "Throughput（吞吐量）",
     "rows": [
@@ -975,7 +975,7 @@
    },
    "one_liner": "Throughput 就像高速公路每小時能通過多少輛車，數字越大代表系統越能消化流量。",
    "versus": {
-    "title": "Latency 🆚 Throughput",
+    "title": "Latency vs Throughput",
     "left_title": "Latency（延遲）",
     "right_title": "Throughput（吞吐量）",
     "rows": [
@@ -1572,7 +1572,7 @@
    },
    "one_liner": "SQL Injection 就像有人在點餐單上偷寫「順便把倉庫鑰匙交出來」，如果廚房照單全收，資料就被搬走了。",
    "versus": {
-    "title": "SQL Injection 🆚 參數化查詢",
+    "title": "SQL Injection vs 參數化查詢",
     "left_title": "SQL Injection（注入攻擊）",
     "right_title": "參數化查詢（Prepared Statement）",
     "rows": [
@@ -1910,7 +1910,7 @@
    },
    "one_liner": "SSR 就像餐廳先把菜做好端上來，使用者一開頁就能看到完整內容，不用等瀏覽器自己慢慢煮。",
    "versus": {
-    "title": "SSR 🆚 CSR",
+    "title": "SSR vs CSR",
     "left_title": "SSR（伺服器端渲染）",
     "right_title": "CSR（客戶端渲染）",
     "rows": [
@@ -1976,7 +1976,7 @@
    },
    "one_liner": "CSR 就像把食譜和食材一起送到你家，瀏覽器要自己動手做，做完才看得到完整畫面。",
    "versus": {
-    "title": "SSR 🆚 CSR",
+    "title": "SSR vs CSR",
     "left_title": "SSR（伺服器端渲染）",
     "right_title": "CSR（客戶端渲染）",
     "rows": [
@@ -2284,7 +2284,7 @@
    },
    "one_liner": "Fine-tuning 就像讓一個已經會說話的員工去上公司內部訓練，學會你們家的用語和流程。",
    "versus": {
-    "title": "RAG 🆚 Fine-tuning",
+    "title": "RAG vs Fine-tuning",
     "left_title": "RAG（檢索增強生成）",
     "right_title": "Fine-tuning（微調）",
     "rows": [
@@ -2623,7 +2623,7 @@
    },
    "one_liner": "陣列就像一排有編號的抽屜，知道號碼就能立刻拿到裡面的東西。",
    "versus": {
-    "title": "Array 🆚 Linked Array",
+    "title": "Array vs Linked Array",
     "left_title": "陣列（Array）",
     "right_title": "鏈結串列（Linked List）",
     "rows": [
@@ -2716,7 +2716,7 @@
    },
    "one_liner": "非同步就像寄 email：寄完就可以做別的事，不用站在信箱前等對方回信。",
    "versus": {
-    "title": "Blocking 🆚 Asynchronous",
+    "title": "Blocking vs Asynchronous",
     "left_title": "阻塞（Blocking）",
     "right_title": "非同步（Asynchronous）",
     "rows": [
@@ -2989,7 +2989,7 @@
    },
    "one_liner": "並行就像一個人邊煮飯邊接電話：兩件事都在進行，其實是快速切換。",
    "versus": {
-    "title": "Concurrency 🆚 Parallel",
+    "title": "Concurrency vs Parallel",
     "left_title": "並行（Concurrency）",
     "right_title": "平行（Parallel）",
     "rows": [
@@ -3300,7 +3300,7 @@
    },
    "one_liner": "最終一致性就像群組訊息：剛發出去不是每個人都立刻看到，但過一陣子就會都收到。",
    "versus": {
-    "title": "Strong 🆚 Eventual Consistency",
+    "title": "Strong vs Eventual Consistency",
     "left_title": "強一致性（Strong）",
     "right_title": "最終一致性（Eventual）",
     "rows": [
@@ -4608,5 +4608,2075 @@
    "one_liner": "零日攻擊就像小偷用一把還沒被發現的萬能鑰匙：防守方連鎖在哪裡都不知道。",
    "versus": null
   }
+ },
+ {
+  "id": "term_113",
+  "word_en": "3C",
+  "word_zh": "電腦通訊消費電子",
+  "full_name": "Computer, Communication, and Consumer Electronics",
+  "definition": "台灣常用來統稱電腦、通訊與消費性電子三大產業與產品。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "實習工作",
+   "面試常考題",
+   "團隊協作"
+  ],
+  "example_sentence": "這家公司的產品線橫跨 3C，從筆電到手機都有。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_114",
+  "word_en": "4G",
+  "word_zh": "第四代行動電話系統",
+  "full_name": "Fourth-generation mobile telephone system",
+  "definition": "第四代行動通訊標準，提供比 3G 更快的行動上網速度。",
+  "category": [
+   "計算機網路"
+  ],
+  "application_scenarios": [
+   "企業網路",
+   "網路除錯",
+   "面試常考題"
+  ],
+  "example_sentence": "山區收不到 4G 訊號時，裝置會自動切回較慢的網路。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_115",
+  "word_en": "ACM",
+  "word_zh": "美國計算機協會",
+  "full_name": "Association for Computing Machinery",
+  "definition": "全球最大的電腦科學專業組織，制定學術標準並出版期刊與會議論文。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "考試",
+   "團隊協作",
+   "專題審查"
+  ],
+  "example_sentence": "這篇論文發表在 ACM 的研討會，具有一定的學術份量。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_116",
+  "word_en": "ADSL",
+  "word_zh": "非對稱數位用戶迴路",
+  "full_name": "Asymmetric Digital Subscriber Line",
+  "definition": "利用既有電話線提供寬頻上網的技術，下載速度通常高於上傳。",
+  "category": [
+   "計算機網路"
+  ],
+  "application_scenarios": [
+   "企業網路",
+   "網路除錯",
+   "面試常考題"
+  ],
+  "example_sentence": "老家還用 ADSL，上傳頻寬不太夠視訊開會。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_117",
+  "word_en": "AI",
+  "word_zh": "人工智慧",
+  "full_name": "Artificial Intelligence",
+  "definition": "讓電腦模擬人類智慧，進行學習、推理、判斷與內容生成。",
+  "category": [
+   "人工智慧"
+  ],
+  "application_scenarios": [
+   "面試必考",
+   "專題實作",
+   "企業導入"
+  ],
+  "example_sentence": "我們專題用 AI 做影像辨識，準確率還不錯。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "系統設計",
+   "演算法面試"
+  ]
+ },
+ {
+  "id": "term_118",
+  "word_en": "Ajax",
+  "word_zh": "非同步 JavaScript 與 XML",
+  "full_name": "Asynchronous JavaScript and XML",
+  "definition": "讓網頁不必重新載入整頁，就能向伺服器交換資料並局部更新畫面。",
+  "category": [
+   "前端開發"
+  ],
+  "application_scenarios": [
+   "網頁開發",
+   "前端開發",
+   "網頁互動"
+  ],
+  "example_sentence": "表單送出後用 Ajax 更新結果，使用者不會看到整頁閃爍。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_119",
+  "word_en": "ALU",
+  "word_zh": "算術邏輯單元",
+  "full_name": "Arithmetic and Logical Unit",
+  "definition": "CPU 中負責算術運算與邏輯運算的硬體元件。",
+  "category": [
+   "作業系統"
+  ],
+  "application_scenarios": [
+   "作業系統課程",
+   "系統程式設計",
+   "CPU設計"
+  ],
+  "example_sentence": "加法、AND、OR 等指令最後都會送進 ALU 執行。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_120",
+  "word_en": "ANSI",
+  "word_zh": "美國國家標準協會",
+  "full_name": "American National Standards Institute",
+  "definition": "制定美國產業標準的組織，許多程式語言與字元編碼標準由其制定。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "考試",
+   "面試常考題",
+   "團隊協作"
+  ],
+  "example_sentence": "這個函式庫遵循 ANSI C 標準，移植性比較好。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_121",
+  "word_en": "ASCII",
+  "word_zh": "美國資訊交換標準碼",
+  "full_name": "American Standard Code for Information Interchange",
+  "definition": "用 7 位元數值代表英文字母、數字與符號的字元編碼標準。",
+  "category": [
+   "作業系統",
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "程式設計",
+   "考試",
+   "面試常考題"
+  ],
+  "example_sentence": "字元 A 的 ASCII 值是 65，a 則是 97。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_122",
+  "word_en": "Blog",
+  "word_zh": "部落格",
+  "full_name": "Web Log",
+  "definition": "以時間排序文章、供人閱讀與留言的個人或主題網站。",
+  "category": [
+   "前端開發"
+  ],
+  "application_scenarios": [
+   "網頁開發",
+   "使用者體驗",
+   "團隊協作"
+  ],
+  "example_sentence": "她把自己的學習筆記整理成一個技術 Blog。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_123",
+  "word_en": "CAD",
+  "word_zh": "電腦輔助設計",
+  "full_name": "Computer-Aided Design",
+  "definition": "用電腦軟體繪製、修改與分析工程或產品設計圖。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "專題實作",
+   "考試",
+   "團隊協作"
+  ],
+  "example_sentence": "機械系同學用 CAD 軟體畫出零件圖。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_124",
+  "word_en": "CD",
+  "word_zh": "光碟",
+  "full_name": "Compact Disc",
+  "definition": "以雷射讀取資料的光學儲存媒體，常見於音樂與資料備份。",
+  "category": [
+   "作業系統"
+  ],
+  "application_scenarios": [
+   "考試",
+   "系統程式設計",
+   "面試常考題"
+  ],
+  "example_sentence": "這張 CD 裡放的是十幾年前的專題備份。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_125",
+  "word_en": "CDMA",
+  "word_zh": "分碼多重存取",
+  "full_name": "Code Division Multiple Access",
+  "definition": "一種無線通訊技術，讓多個使用者以不同編碼共用同一頻段。",
+  "category": [
+   "計算機網路"
+  ],
+  "application_scenarios": [
+   "企業網路",
+   "網路除錯",
+   "面試常考題"
+  ],
+  "example_sentence": "CDMA 是早期行動通訊的重要多重存取技術。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_126",
+  "word_en": "CD-ROM",
+  "word_zh": "唯讀光碟",
+  "full_name": "CD Read-Only Memory",
+  "definition": "只能讀取、無法寫入的光碟格式。",
+  "category": [
+   "作業系統"
+  ],
+  "application_scenarios": [
+   "考試",
+   "系統程式設計",
+   "面試常考題"
+  ],
+  "example_sentence": "安裝程式還在 CD-ROM 的年代，換片是日常。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_127",
+  "word_en": "CD-RW",
+  "word_zh": "可複寫光碟",
+  "full_name": "CD-Rewritable",
+  "definition": "可以重複抹寫與讀取的光碟格式。",
+  "category": [
+   "作業系統"
+  ],
+  "application_scenarios": [
+   "考試",
+   "系統程式設計",
+   "面試常考題"
+  ],
+  "example_sentence": "以前用 CD-RW 燒錄報告，容量滿了就再抹掉重燒。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_128",
+  "word_en": "CGI",
+  "word_zh": "通用閘道介面",
+  "full_name": "Common Gateway Interface",
+  "definition": "早期讓網頁伺服器執行外部程式並回傳動態內容的介面標準。",
+  "category": [
+   "後端開發"
+  ],
+  "application_scenarios": [
+   "後端開發",
+   "網頁開發",
+   "面試常考題"
+  ],
+  "example_sentence": "傳統 CGI 每次請求都啟動新程序，尖峰時效能負擔較大。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_129",
+  "word_en": "CISC",
+  "word_zh": "複雜指令集電腦",
+  "full_name": "Complex Instruction Set Computer",
+  "definition": "CPU 採用較複雜的指令集，單一指令可完成多步驟工作。",
+  "category": [
+   "作業系統"
+  ],
+  "application_scenarios": [
+   "作業系統課程",
+   "系統程式設計",
+   "CPU設計"
+  ],
+  "example_sentence": "x86 是典型的 CISC 架構，指令種類多但效能與相容性兼顧。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_130",
+  "word_en": "CPU",
+  "word_zh": "中央處理器",
+  "full_name": "Central Processing Unit",
+  "definition": "電腦負責解讀與執行指令、進行運算的核心晶片。",
+  "category": [
+   "作業系統"
+  ],
+  "application_scenarios": [
+   "作業系統課程",
+   "系統程式設計",
+   "CPU設計"
+  ],
+  "example_sentence": "這顆 CPU 有八個核心，跑編譯會快很多。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_131",
+  "word_en": "CS",
+  "word_zh": "計算機科學",
+  "full_name": "Computer Science",
+  "definition": "研究電腦理論、演算法、軟硬體與資訊處理的學科。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "考試",
+   "面試常考題",
+   "團隊協作"
+  ],
+  "example_sentence": "他從 CS 系畢業後投入後端開發工作。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_132",
+  "word_en": "DBA",
+  "word_zh": "資料庫管理員",
+  "full_name": "Database Administrator",
+  "definition": "負責資料庫建置、備份、效能調校與權限管理的角色。",
+  "category": [
+   "資料庫"
+  ],
+  "application_scenarios": [
+   "資料庫設計",
+   "面試常考題",
+   "團隊協作"
+  ],
+  "example_sentence": "這次資料庫移轉由 DBA 規劃備份與回滾流程。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_133",
+  "word_en": "DBMS",
+  "word_zh": "資料庫管理系統",
+  "full_name": "Database Management System",
+  "definition": "管理資料存取、交易、備份與權限的軟體，例如 MySQL、PostgreSQL。",
+  "category": [
+   "資料庫"
+  ],
+  "application_scenarios": [
+   "資料庫設計",
+   "資料庫課程",
+   "面試常考題"
+  ],
+  "example_sentence": "專題用 PostgreSQL 這套 DBMS，省下自己造輪子的時間。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_134",
+  "word_en": "DVD",
+  "word_zh": "數位多功能光碟",
+  "full_name": "Digital Versatile Disc",
+  "definition": "容量比 CD 更大的光學儲存媒體，可存放影片或大量資料。",
+  "category": [
+   "作業系統"
+  ],
+  "application_scenarios": [
+   "考試",
+   "系統程式設計",
+   "面試常考題"
+  ],
+  "example_sentence": "舊電腦的光碟機讀不到這片 DVD。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_135",
+  "word_en": "EDI",
+  "word_zh": "電子資料交換",
+  "full_name": "Electronic Data Interchange",
+  "definition": "企業之間以標準格式自動交換訂單、發票等商業文件。",
+  "category": [
+   "後端開發"
+  ],
+  "application_scenarios": [
+   "後端開發",
+   "企業網路",
+   "團隊協作"
+  ],
+  "example_sentence": "供應鏈系統透過 EDI 自動交換採購單，減少人工輸入。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_136",
+  "word_en": "EOF",
+  "word_zh": "檔案結束",
+  "full_name": "End of File",
+  "definition": "表示資料流或檔案已讀取完畢的標記。",
+  "category": [
+   "作業系統"
+  ],
+  "application_scenarios": [
+   "程式設計",
+   "作業系統課程",
+   "面試常考題"
+  ],
+  "example_sentence": "讀檔迴圈要判斷 EOF，否則可能多讀一筆空白資料。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_137",
+  "word_en": "EPROM",
+  "word_zh": "可擦拭可改寫唯讀記憶體",
+  "full_name": "Erasable Programmable Read-Only Memory",
+  "definition": "可用紫外線抹除並重新寫入的唯讀記憶體。",
+  "category": [
+   "作業系統"
+  ],
+  "application_scenarios": [
+   "作業系統課程",
+   "系統程式設計",
+   "CPU設計"
+  ],
+  "example_sentence": "早期韌體常用 EPROM，更新時得拆下來重新燒錄。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_138",
+  "word_en": "FTP",
+  "word_zh": "檔案傳輸協定",
+  "full_name": "File Transfer Protocol",
+  "definition": "在用戶端與伺服器之間上傳、下載檔案的標準協定。",
+  "category": [
+   "計算機網路"
+  ],
+  "application_scenarios": [
+   "企業網路",
+   "網路除錯",
+   "後端開發"
+  ],
+  "example_sentence": "以前架站都用 FTP 上傳網頁檔案。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_139",
+  "word_en": "GSM",
+  "word_zh": "全球行動通訊系統",
+  "full_name": "Global System for Mobile Communications",
+  "definition": "一種廣泛使用的第二代行動通訊標準。",
+  "category": [
+   "計算機網路"
+  ],
+  "application_scenarios": [
+   "企業網路",
+   "網路除錯",
+   "面試常考題"
+  ],
+  "example_sentence": "GSM 讓不同國家的手機可以漫遊通話。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_140",
+  "word_en": "GUI",
+  "word_zh": "圖形化使用者介面",
+  "full_name": "Graphical User Interface",
+  "definition": "以視窗、圖示、按鈕等視覺元件操作電腦的介面。",
+  "category": [
+   "前端開發"
+  ],
+  "application_scenarios": [
+   "使用者體驗",
+   "前端開發",
+   "面試常考題"
+  ],
+  "example_sentence": "有了 GUI，使用者不用背指令也能操作軟體。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_141",
+  "word_en": "HTML",
+  "word_zh": "超文件標記語言",
+  "full_name": "HyperText Markup Language",
+  "definition": "描述網頁結構與內容的標記語言，是瀏覽器顯示頁面的基礎。",
+  "category": [
+   "前端開發"
+  ],
+  "application_scenarios": [
+   "網頁開發",
+   "前端開發",
+   "面試必考"
+  ],
+  "example_sentence": "這個頁面的標題與按鈕都是用 HTML 定義的。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_142",
+  "word_en": "ICANN",
+  "word_zh": "網際網路名稱與數字位址分配機構",
+  "full_name": "Internet Corporation for Assigned Names and Numbers",
+  "definition": "負責協調網域名稱與 IP 位址等全球網路資源的非營利組織。",
+  "category": [
+   "計算機網路"
+  ],
+  "application_scenarios": [
+   "企業網路",
+   "網路除錯",
+   "考試"
+  ],
+  "example_sentence": "新頂級網域的開放，需要經過 ICANN 的協調。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_143",
+  "word_en": "IDE",
+  "word_zh": "整合開發環境",
+  "full_name": "Integrated Development Environment",
+  "definition": "把編輯器、編譯器、除錯器與執行工具整合在一起的軟體。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "程式設計",
+   "實習工作",
+   "團隊協作"
+  ],
+  "example_sentence": "用 IDE 設中斷點除錯，比一直印 log 有效率。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_144",
+  "word_en": "IEEE",
+  "word_zh": "電機電子工程師學會",
+  "full_name": "Institute of Electrical and Electronics Engineers",
+  "definition": "全球最大的專業技術組織之一，制定許多電機、電子與網路標準。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "考試",
+   "團隊協作",
+   "專題審查"
+  ],
+  "example_sentence": "這份無線網路規格由 IEEE 制定。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_145",
+  "word_en": "I/O",
+  "word_zh": "輸入輸出",
+  "full_name": "Input/Output",
+  "definition": "電腦與外部裝置之間交換資料的過程。",
+  "category": [
+   "作業系統"
+  ],
+  "application_scenarios": [
+   "作業系統課程",
+   "系統程式設計",
+   "效能調校"
+  ],
+  "example_sentence": "大量磁碟 I/O 往往是資料庫效能的瓶頸。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_146",
+  "word_en": "IP",
+  "word_zh": "網際網路協定",
+  "full_name": "Internet Protocol",
+  "definition": "負責在網路上定址與路由封包的協定，是網際網路通訊的基礎。",
+  "category": [
+   "計算機網路"
+  ],
+  "application_scenarios": [
+   "企業網路",
+   "系統設計",
+   "面試必考"
+  ],
+  "example_sentence": "每台連上網路的裝置都需要一個 IP 位址。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_147",
+  "word_en": "ISO",
+  "word_zh": "國際標準化組織",
+  "full_name": "International Organization for Standardization",
+  "definition": "制定各類國際標準的組織，資訊領域常見其品質與安全標準。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "考試",
+   "團隊協作",
+   "面試常考題"
+  ],
+  "example_sentence": "公司導入 ISO 27001 來強化資訊安全管理。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_148",
+  "word_en": "ISP",
+  "word_zh": "網際網路服務提供者",
+  "full_name": "Internet Service Provider",
+  "definition": "提供使用者連上網際網路服務的公司，例如中華電信、遠傳。",
+  "category": [
+   "計算機網路"
+  ],
+  "application_scenarios": [
+   "企業網路",
+   "網路除錯",
+   "面試常考題"
+  ],
+  "example_sentence": "家中網路斷線時，先確認是路由器還是 ISP 的問題。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_149",
+  "word_en": "IT",
+  "word_zh": "資訊科技",
+  "full_name": "Information Technology",
+  "definition": "管理和處理資訊所採用的各種技術與系統的統稱。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "實習工作",
+   "團隊協作",
+   "面試常考題"
+  ],
+  "example_sentence": "公司 IT 部門負責帳號權限與內部系統維運。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_150",
+  "word_en": "LAN",
+  "word_zh": "區域網路",
+  "full_name": "Local Area Network",
+  "definition": "涵蓋範圍較小、通常位於同一辦公室或校園內的網路。",
+  "category": [
+   "計算機網路"
+  ],
+  "application_scenarios": [
+   "企業網路",
+   "網路除錯",
+   "面試常考題"
+  ],
+  "example_sentence": "實驗室裡的電腦透過 LAN 共用一台印表機。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_151",
+  "word_en": "MIPS",
+  "word_zh": "每秒百萬指令",
+  "full_name": "Million Instructions Per Second",
+  "definition": "衡量 CPU 執行速度的單位，代表每秒可執行幾百萬條指令。",
+  "category": [
+   "作業系統"
+  ],
+  "application_scenarios": [
+   "作業系統課程",
+   "系統程式設計",
+   "CPU設計"
+  ],
+  "example_sentence": "早期的 CPU 規格常以 MIPS 來標示效能。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_152",
+  "word_en": "NAT",
+  "word_zh": "網路位址轉譯",
+  "full_name": "Network Address Translation",
+  "definition": "讓多台裝置共用一個對外 IP，並在內部私有位址與公有位址間轉換。",
+  "category": [
+   "計算機網路"
+  ],
+  "application_scenarios": [
+   "企業網路",
+   "系統設計",
+   "網路除錯"
+  ],
+  "example_sentence": "家裡的分享器就是靠 NAT 讓所有裝置共用一個 IP。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_153",
+  "word_en": "OOP",
+  "word_zh": "物件導向程式設計",
+  "full_name": "Object-Oriented Programming",
+  "definition": "用物件、類別、封裝、繼承與多型來組織程式的開發範式。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "物件導向課程",
+   "程式設計",
+   "面試必考"
+  ],
+  "example_sentence": "這個專案用 OOP 把付款流程拆成可替換的物件。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_154",
+  "word_en": "OS",
+  "word_zh": "作業系統",
+  "full_name": "Operating System",
+  "definition": "管理硬體資源、提供程式執行環境與檔案系統的系統軟體。",
+  "category": [
+   "作業系統"
+  ],
+  "application_scenarios": [
+   "作業系統課程",
+   "系統程式設計",
+   "面試必考"
+  ],
+  "example_sentence": "程序排程與記憶體管理都是 OS 的核心工作。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_155",
+  "word_en": "PCB",
+  "word_zh": "程序控制區塊",
+  "full_name": "Process Control Block",
+  "definition": "作業系統保存行程狀態、程式計數器與資源資訊的資料結構。",
+  "category": [
+   "作業系統"
+  ],
+  "application_scenarios": [
+   "作業系統課程",
+   "系統程式設計",
+   "面試常考題"
+  ],
+  "example_sentence": "執行環境切換時，OS 會把目前行程的狀態存進 PCB。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_156",
+  "word_en": "PDA",
+  "word_zh": "個人數位助理",
+  "full_name": "Personal Digital Assistant",
+  "definition": "早期的掌上型電腦，可管理通訊錄、行事曆與簡單應用。",
+  "category": [
+   "作業系統"
+  ],
+  "application_scenarios": [
+   "考試",
+   "使用者體驗",
+   "面試常考題"
+  ],
+  "example_sentence": "智慧手機普及後，PDA 幾乎走入歷史。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_157",
+  "word_en": "QoS",
+  "word_zh": "服務品質",
+  "full_name": "Quality of Service",
+  "definition": "透過頻寬保留、優先權等機制，確保網路服務達到預期品質。",
+  "category": [
+   "計算機網路"
+  ],
+  "application_scenarios": [
+   "企業網路",
+   "視訊通話",
+   "系統設計"
+  ],
+  "example_sentence": "視訊會議需要 QoS，才能避免畫面一直卡頓。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_158",
+  "word_en": "RAM",
+  "word_zh": "隨機存取記憶體",
+  "full_name": "Random Access Memory",
+  "definition": "CPU 可直接讀寫的暫時性記憶體，關機後資料會消失。",
+  "category": [
+   "作業系統"
+  ],
+  "application_scenarios": [
+   "作業系統課程",
+   "系統程式設計",
+   "效能調校"
+  ],
+  "example_sentence": "記憶體不夠時，系統會把資料 swap 到硬碟，速度明顯變慢。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_159",
+  "word_en": "RFID",
+  "word_zh": "無線射頻識別",
+  "full_name": "Radio Frequency Identification",
+  "definition": "利用無線電波辨識標籤與物件，常見於門禁卡與物流追蹤。",
+  "category": [
+   "計算機網路"
+  ],
+  "application_scenarios": [
+   "物聯網",
+   "企業網路",
+   "團隊協作"
+  ],
+  "example_sentence": "倉庫用 RFID 標籤自動盤點，省下人工掃條碼的時間。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_160",
+  "word_en": "RISC",
+  "word_zh": "精簡指令集電腦",
+  "full_name": "Reduced Instruction Set Computer",
+  "definition": "CPU 採用較精簡、固定長度的指令集，強調管線化與效率。",
+  "category": [
+   "作業系統"
+  ],
+  "application_scenarios": [
+   "作業系統課程",
+   "系統程式設計",
+   "CPU設計"
+  ],
+  "example_sentence": "ARM 處理器是 RISC 架構，廣泛用在手機上。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_161",
+  "word_en": "ROM",
+  "word_zh": "唯讀記憶體",
+  "full_name": "Read-Only Memory",
+  "definition": "出廠後通常只能讀取、用於存放韌體或開機程式的記憶體。",
+  "category": [
+   "作業系統"
+  ],
+  "application_scenarios": [
+   "作業系統課程",
+   "系統程式設計",
+   "CPU設計"
+  ],
+  "example_sentence": "主機板的 BIOS 通常存放在 ROM 裡。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_162",
+  "word_en": "RSS",
+  "word_zh": "簡易資訊整合",
+  "full_name": "Really Simple Syndication",
+  "definition": "讓使用者訂閱網站更新、以標準格式取得最新內容的技術。",
+  "category": [
+   "計算機網路"
+  ],
+  "application_scenarios": [
+   "網頁開發",
+   "使用者體驗",
+   "團隊協作"
+  ],
+  "example_sentence": "很多技術 Blog 仍提供 RSS，方便讀者用閱讀器追蹤。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_163",
+  "word_en": "SQL",
+  "word_zh": "結構化查詢語言",
+  "full_name": "Structured Query Language",
+  "definition": "用來查詢、新增、修改與管理關聯式資料庫的標準語言。",
+  "category": [
+   "資料庫"
+  ],
+  "application_scenarios": [
+   "資料庫課程",
+   "資料庫設計",
+   "面試必考"
+  ],
+  "example_sentence": "這段 SQL 用 JOIN 把訂單與會員資料串起來。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_164",
+  "word_en": "USB",
+  "word_zh": "萬用序列匯流排",
+  "full_name": "Universal Serial Bus",
+  "definition": "常見的電腦週邊連接介面，可傳輸資料並供電。",
+  "category": [
+   "作業系統"
+  ],
+  "application_scenarios": [
+   "系統程式設計",
+   "考試",
+   "團隊協作"
+  ],
+  "example_sentence": "接上 USB 隨身碟後，系統會自動掛載成一個磁碟。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_165",
+  "word_en": "VLSI",
+  "word_zh": "超大型積體電路",
+  "full_name": "Very-Large-Scale Integration",
+  "definition": "把大量電晶體整合到單一晶片上的積體電路技術。",
+  "category": [
+   "作業系統"
+  ],
+  "application_scenarios": [
+   "CPU設計",
+   "系統程式設計",
+   "考試"
+  ],
+  "example_sentence": "現代 CPU 是 VLSI 技術的成果，晶片內含數十億個電晶體。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_166",
+  "word_en": "VPN",
+  "word_zh": "虛擬私人網路",
+  "full_name": "Virtual Private Network",
+  "definition": "在公用網路上建立加密通道，讓遠端裝置安全連回內部網路。",
+  "category": [
+   "計算機網路"
+  ],
+  "application_scenarios": [
+   "資安",
+   "企業網路",
+   "系統設計"
+  ],
+  "example_sentence": "出差時先連公司 VPN，才能存取內部系統。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "資安防護",
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_167",
+  "word_en": "WAP",
+  "word_zh": "無線應用通訊協定",
+  "full_name": "Wireless Application Protocol",
+  "definition": "早期讓行動裝置瀏覽簡化版網頁的無線通訊協定。",
+  "category": [
+   "計算機網路"
+  ],
+  "application_scenarios": [
+   "企業網路",
+   "網路除錯",
+   "面試常考題"
+  ],
+  "example_sentence": "在智慧手機出現前，手機上網常使用 WAP。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_168",
+  "word_en": "Wi-Fi",
+  "word_zh": "無線相容認證",
+  "full_name": "Wireless Fidelity",
+  "definition": "基於 IEEE 802.11 的無線區域網路技術，讓裝置不用接線就能上網。",
+  "category": [
+   "計算機網路"
+  ],
+  "application_scenarios": [
+   "企業網路",
+   "網路除錯",
+   "使用者體驗"
+  ],
+  "example_sentence": "會議室的 Wi-Fi 密碼貼在門後。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_169",
+  "word_en": "WWW",
+  "word_zh": "全球資訊網",
+  "full_name": "World Wide Web",
+  "definition": "透過 HTTP 與超連結存取的全球資訊系統，也就是我們常說的網站。",
+  "category": [
+   "計算機網路"
+  ],
+  "application_scenarios": [
+   "網頁開發",
+   "網路除錯",
+   "面試常考題"
+  ],
+  "example_sentence": "WWW 讓網路從學術文件走向大眾應用。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_170",
+  "word_en": "XML",
+  "word_zh": "可延伸標記語言",
+  "full_name": "eXtensible Markup Language",
+  "definition": "用標籤描述結構化資料的標記語言，常用於設定檔與資料交換。",
+  "category": [
+   "後端開發"
+  ],
+  "application_scenarios": [
+   "後端開發",
+   "系統設計",
+   "團隊協作"
+  ],
+  "example_sentence": "這支 API 同時支援 JSON 與 XML 回應格式。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_171",
+  "word_en": "F2E",
+  "word_zh": "前端工程師",
+  "full_name": "Front-End Engineer",
+  "definition": "負責實作網頁介面、互動與瀏覽器效能的工程角色。",
+  "category": [
+   "前端開發"
+  ],
+  "application_scenarios": [
+   "實習工作",
+   "面試常考題",
+   "團隊協作"
+  ],
+  "example_sentence": "F2E 把設計稿切版成可互動的網頁。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_172",
+  "word_en": "MIS",
+  "word_zh": "資訊管理系統",
+  "full_name": "Management Information System",
+  "definition": "以資訊系統支援企業管理與決策的領域，也常指負責網管與系統維運的部門。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "實習工作",
+   "企業網路",
+   "團隊協作"
+  ],
+  "example_sentence": "MIS 幫同事重設帳號並設定網路權限。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_173",
+  "word_en": "PG",
+  "word_zh": "程式設計師",
+  "full_name": "Programmer",
+  "definition": "負責撰寫、修改與維護程式碼的工程角色。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "實習工作",
+   "程式設計",
+   "團隊協作"
+  ],
+  "example_sentence": "PG 依照規格把功能寫出來，再交給 QA 測試。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_174",
+  "word_en": "PM",
+  "word_zh": "產品與專案經理",
+  "full_name": "Product Manager / Project Manager",
+  "definition": "負責釐清需求、排定優先順序並協調團隊交付的角色。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "實習工作",
+   "團隊協作",
+   "專題管理"
+  ],
+  "example_sentence": "PM 把客戶需求整理成規格，排進下一個衝刺。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_175",
+  "word_en": "QA",
+  "word_zh": "品質保證",
+  "full_name": "Quality Assurance",
+  "definition": "透過流程與測試確保產品品質的角色或活動。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "實習工作",
+   "團隊協作",
+   "效能測試"
+  ],
+  "example_sentence": "QA 在 release 前跑完一輪回歸測試。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_176",
+  "word_en": "QC",
+  "word_zh": "品質控制",
+  "full_name": "Quality Control",
+  "definition": "針對成品進行檢查與測試，找出不符合標準的問題。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "實習工作",
+   "團隊協作",
+   "效能測試"
+  ],
+  "example_sentence": "QC 抽驗這批裝置，發現部分按鍵不良。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_177",
+  "word_en": "RD",
+  "word_zh": "研究與開發",
+  "full_name": "Research and Development",
+  "definition": "企業中負責新技術研究與產品開發的部門或職能。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "實習工作",
+   "專題實作",
+   "團隊協作"
+  ],
+  "example_sentence": "公司把 RD 分成平台組與應用組。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_178",
+  "word_en": "SA",
+  "word_zh": "系統分析師",
+  "full_name": "System Analyst",
+  "definition": "分析業務需求、定義系統功能與流程的角色。",
+  "category": [
+   "系統設計"
+  ],
+  "application_scenarios": [
+   "系統設計",
+   "專題管理",
+   "團隊協作"
+  ],
+  "example_sentence": "SA 訪談使用者後畫出系統流程圖。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_179",
+  "word_en": "SD",
+  "word_zh": "系統設計師",
+  "full_name": "System Designer",
+  "definition": "把需求轉換成系統架構、模組與資料設計的角色。",
+  "category": [
+   "系統設計"
+  ],
+  "application_scenarios": [
+   "系統設計",
+   "專題管理",
+   "團隊協作"
+  ],
+  "example_sentence": "SD 決定服務要怎麼拆分與部署。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_180",
+  "word_en": "SE",
+  "word_zh": "系統工程師",
+  "full_name": "System Engineer",
+  "definition": "負責系統環境建置、整合、維運與問題排除的工程角色。",
+  "category": [
+   "作業系統",
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "系統設計",
+   "伺服器維運",
+   "團隊協作"
+  ],
+  "example_sentence": "SE 協助把新服務部署到正式環境。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_181",
+  "word_en": "UI",
+  "word_zh": "使用者介面設計",
+  "full_name": "User Interface Designer",
+  "definition": "設計畫面版面、元件與互動外觀，讓產品好操作。",
+  "category": [
+   "前端開發"
+  ],
+  "application_scenarios": [
+   "使用者體驗",
+   "前端開發",
+   "團隊協作"
+  ],
+  "example_sentence": "UI 設計師把按鈕與表單排成清楚的視覺層級。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_182",
+  "word_en": "UX",
+  "word_zh": "使用者體驗設計",
+  "full_name": "User Experience Designer",
+  "definition": "研究使用者行為與流程，設計整體使用感受與互動。",
+  "category": [
+   "前端開發"
+  ],
+  "application_scenarios": [
+   "使用者體驗",
+   "前端開發",
+   "團隊協作"
+  ],
+  "example_sentence": "UX 訪談後發現結帳流程步驟太多，建議簡化。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_183",
+  "word_en": "VD",
+  "word_zh": "視覺設計師",
+  "full_name": "Visual Designer",
+  "definition": "負責品牌視覺、配色、圖像與版面風格設計的角色。",
+  "category": [
+   "前端開發"
+  ],
+  "application_scenarios": [
+   "使用者體驗",
+   "團隊協作",
+   "專題實作"
+  ],
+  "example_sentence": "VD 產出設計稿後，前端再依照標註切版。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_184",
+  "word_en": "RTP",
+  "word_zh": "即時傳輸協定",
+  "full_name": "Real-time Transport Protocol",
+  "definition": "用來在網路上即時傳送影音資料的協定，常搭配串流服務使用。",
+  "category": [
+   "計算機網路"
+  ],
+  "application_scenarios": [
+   "視訊通話",
+   "直播",
+   "語音通話"
+  ],
+  "example_sentence": "視訊會議用 RTP 傳送即時聲音與影像。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_185",
+  "word_en": "RTSP",
+  "word_zh": "即時串流協定",
+  "full_name": "Real Time Streaming Protocol",
+  "definition": "控制影音串流播放、暫停與跳轉的網路協定。",
+  "category": [
+   "計算機網路"
+  ],
+  "application_scenarios": [
+   "影音串流",
+   "直播",
+   "視訊通話"
+  ],
+  "example_sentence": "監視器系統常用 RTSP 提供即時影像串流。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_186",
+  "word_en": "AWS",
+  "word_zh": "亞馬遜雲端服務",
+  "full_name": "Amazon Web Services",
+  "definition": "亞馬遜提供的雲端運算平台，包含運算、儲存、資料庫等服務。",
+  "category": [
+   "DevOps"
+  ],
+  "application_scenarios": [
+   "雲端部署",
+   "系統設計",
+   "DevOps"
+  ],
+  "example_sentence": "我們把服務部署到 AWS，用多少算多少。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_187",
+  "word_en": "EC2",
+  "word_zh": "亞馬遜彈性雲端運算",
+  "full_name": "Amazon Elastic Compute Cloud",
+  "definition": "AWS 提供的虛擬伺服器服務，可依需求快速啟停與擴充。",
+  "category": [
+   "DevOps"
+  ],
+  "application_scenarios": [
+   "雲端部署",
+   "伺服器維運",
+   "DevOps"
+  ],
+  "example_sentence": "流量變大時，多開幾台 EC2 來分散請求。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_188",
+  "word_en": "S3",
+  "word_zh": "亞馬遜簡易儲存服務",
+  "full_name": "Amazon Simple Storage Service",
+  "definition": "AWS 提供的物件儲存服務，常用來存放圖片、影片與備份檔。",
+  "category": [
+   "DevOps"
+  ],
+  "application_scenarios": [
+   "雲端部署",
+   "網站部署",
+   "DevOps"
+  ],
+  "example_sentence": "使用者上傳的照片會先存到 S3。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_189",
+  "word_en": "GCP",
+  "word_zh": "Google 雲端平台",
+  "full_name": "Google Cloud Platform",
+  "definition": "Google 提供的雲端運算平台，包含運算、資料分析與機器學習服務。",
+  "category": [
+   "DevOps"
+  ],
+  "application_scenarios": [
+   "雲端部署",
+   "系統設計",
+   "DevOps"
+  ],
+  "example_sentence": "團隊用 GCP 的 BigQuery 分析使用者行為。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_190",
+  "word_en": "IaaS",
+  "word_zh": "基礎架構即服務",
+  "full_name": "Infrastructure as a Service",
+  "definition": "把虛擬機器、儲存與網路等基礎資源以租用方式提供的雲端模式。",
+  "category": [
+   "DevOps"
+  ],
+  "application_scenarios": [
+   "雲端部署",
+   "伺服器維運",
+   "DevOps"
+  ],
+  "example_sentence": "IaaS 讓公司不用自己買機器就能架設伺服器。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_191",
+  "word_en": "PaaS",
+  "word_zh": "平台即服務",
+  "full_name": "Platform as a Service",
+  "definition": "提供執行環境、資料庫與部署工具，讓開發者專注寫程式的雲端模式。",
+  "category": [
+   "DevOps"
+  ],
+  "application_scenarios": [
+   "雲端部署",
+   "後端開發",
+   "DevOps"
+  ],
+  "example_sentence": "把程式推上 PaaS，平台會自動處理擴充與部署。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_192",
+  "word_en": "SaaS",
+  "word_zh": "軟體即服務",
+  "full_name": "Software as a Service",
+  "definition": "以網路直接提供軟體服務、使用者不需自行安裝維護的模式。",
+  "category": [
+   "DevOps",
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "雲端部署",
+   "企業導入",
+   "團隊協作"
+  ],
+  "example_sentence": "Google Workspace 就是常見的 SaaS。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_193",
+  "word_en": "IAM",
+  "word_zh": "身分與存取管理",
+  "full_name": "Identity and Access Management",
+  "definition": "管理使用者身分、角色與資源存取權限的機制。",
+  "category": [
+   "系統設計"
+  ],
+  "application_scenarios": [
+   "資安",
+   "資安防護",
+   "系統設計"
+  ],
+  "example_sentence": "用 IAM 設定只有維運人員能重啟正式環境。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "資安防護",
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_194",
+  "word_en": "OUs",
+  "word_zh": "組織單位",
+  "full_name": "Organizational Units",
+  "definition": "目錄服務中用來分組使用者與資源、方便套用政策的單位。",
+  "category": [
+   "系統設計"
+  ],
+  "application_scenarios": [
+   "資安",
+   "企業網路",
+   "系統設計"
+  ],
+  "example_sentence": "把不同部門放在不同 OUs，權限比較好管理。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_195",
+  "word_en": "SCP",
+  "word_zh": "服務控制政策",
+  "full_name": "Service Control Policies",
+  "definition": "雲端組織中用來限制成員帳號可用服務與權限的政策。",
+  "category": [
+   "系統設計"
+  ],
+  "application_scenarios": [
+   "資安",
+   "雲端部署",
+   "系統設計"
+  ],
+  "example_sentence": "用 SCP 禁止底下的帳號開到未核准的區域。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "資安防護",
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_196",
+  "word_en": "STS",
+  "word_zh": "安全權杖服務",
+  "full_name": "Security Token Service",
+  "definition": "發放短期存取權杖的服務，讓應用程式以有限權限安全存取資源。",
+  "category": [
+   "系統設計"
+  ],
+  "application_scenarios": [
+   "資安",
+   "雲端部署",
+   "系統設計"
+  ],
+  "example_sentence": "後端透過 STS 換取臨時憑證，不用長期保存金鑰。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "資安防護",
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_197",
+  "word_en": "2FA",
+  "word_zh": "雙因子驗證",
+  "full_name": "Two-factor Authentication",
+  "definition": "登入時要求兩種不同類型的驗證，例如密碼加上手機驗證碼。",
+  "category": [
+   "系統設計"
+  ],
+  "application_scenarios": [
+   "資安",
+   "資安防護",
+   "會員系統"
+  ],
+  "example_sentence": "重要系統請開啟 2FA，降低帳號被盜的風險。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "資安防護",
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_198",
+  "word_en": "MFA",
+  "word_zh": "多因子驗證",
+  "full_name": "Multi-factor Authentication",
+  "definition": "要求兩個以上不同驗證因子的登入機制，比單一密碼更安全。",
+  "category": [
+   "系統設計"
+  ],
+  "application_scenarios": [
+   "資安",
+   "資安防護",
+   "會員系統"
+  ],
+  "example_sentence": "公司規定登入 VPN 必須通過 MFA。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "資安防護",
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_199",
+  "word_en": "BSD",
+  "word_zh": "柏克萊軟體授權",
+  "full_name": "Berkeley Software Distribution License",
+  "definition": "一種寬鬆的開源授權，允許修改與商用，但需保留著作權聲明。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "開源貢獻",
+   "團隊協作",
+   "專題實作"
+  ],
+  "example_sentence": "這個套件採用 BSD 授權，商用上相對自由。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_200",
+  "word_en": "GPL",
+  "word_zh": "GNU 通用公眾授權",
+  "full_name": "GNU General Public License",
+  "definition": "一種強調開源傳染性的授權，散布修改後的程式需以相同授權釋出。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "開源貢獻",
+   "團隊協作",
+   "專題實作"
+  ],
+  "example_sentence": "使用 GPL 元件時，要留意整體授權的相容性。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_201",
+  "word_en": "LGPL",
+  "word_zh": "GNU 寬通用公眾授權",
+  "full_name": "GNU Lesser General Public License",
+  "definition": "比 GPL 寬鬆的授權，允許以函式庫形式被閉源程式連結使用。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "開源貢獻",
+   "團隊協作",
+   "專題實作"
+  ],
+  "example_sentence": "這個函式庫採 LGPL，商業軟體仍可動態連結使用。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_202",
+  "word_en": "MIT License",
+  "word_zh": "MIT 授權條款",
+  "full_name": "The MIT License",
+  "definition": "非常寬鬆的開源授權，幾乎不限制用途，只需保留授權與著作權聲明。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "開源貢獻",
+   "團隊協作",
+   "專題實作"
+  ],
+  "example_sentence": "這個專案用 MIT License，方便其他人自由使用。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_203",
+  "word_en": "AMS",
+  "word_zh": "合作與會員管理系統",
+  "full_name": "Association Management System",
+  "definition": "管理會員資料、活動與繳費等協會業務的資訊系統。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "後端開發",
+   "會員系統",
+   "團隊協作"
+  ],
+  "example_sentence": "協會用 AMS 管理會員名冊與年費。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_204",
+  "word_en": "CMS",
+  "word_zh": "內容管理系統",
+  "full_name": "Content Management System",
+  "definition": "讓非工程人員也能新增、編輯與發布網站內容的系統。",
+  "category": [
+   "後端開發",
+   "前端開發"
+  ],
+  "application_scenarios": [
+   "網頁開發",
+   "後端開發",
+   "團隊協作"
+  ],
+  "example_sentence": "公司官網用 CMS，行銷同仁可以自己更新文章。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_205",
+  "word_en": "CRM",
+  "word_zh": "客戶關係管理",
+  "full_name": "Customer Relationship Management",
+  "definition": "管理客戶資料、互動紀錄與銷售流程的系統或策略。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "後端開發",
+   "企業導入",
+   "團隊協作"
+  ],
+  "example_sentence": "業務把每次拜訪紀錄都寫進 CRM。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_206",
+  "word_en": "ERP",
+  "word_zh": "企業資源規劃",
+  "full_name": "Enterprise Resource Planning",
+  "definition": "整合財務、採購、庫存與人事等企業流程的資訊系統。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "企業導入",
+   "後端開發",
+   "團隊協作"
+  ],
+  "example_sentence": "公司導入 ERP 後，庫存與會計資料終於對得起來。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_207",
+  "word_en": "MAP",
+  "word_zh": "行銷自動化平台",
+  "full_name": "Marketing Automation Platform",
+  "definition": "自動執行行銷活動、寄送通知與追蹤成效的平台。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "企業導入",
+   "後端開發",
+   "團隊協作"
+  ],
+  "example_sentence": "用 MAP 設定歡迎信，新會員註冊後自動寄出。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_208",
+  "word_en": "PIM",
+  "word_zh": "產品資訊管理",
+  "full_name": "Product Information Management",
+  "definition": "集中管理產品規格、圖片與描述等資訊的系統。",
+  "category": [
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "企業導入",
+   "後端開發",
+   "團隊協作"
+  ],
+  "example_sentence": "上架新商品前，先把資料整理進 PIM。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "系統設計"
+  ]
+ },
+ {
+  "id": "term_209",
+  "word_en": "TDZ",
+  "word_zh": "暫時性死區",
+  "full_name": "Temporal Dead Zone",
+  "definition": "JavaScript 中 let 與 const 變數在宣告前無法存取的區間。",
+  "category": [
+   "前端開發"
+  ],
+  "application_scenarios": [
+   "程式語言課程",
+   "前端開發",
+   "面試常考題"
+  ],
+  "example_sentence": "在 TDZ 內取用變數會直接拋出錯誤。",
+  "related_terms": [],
+  "frequency": "nice",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
+ },
+ {
+  "id": "term_210",
+  "word_en": "CSV",
+  "word_zh": "逗號分隔值",
+  "full_name": "Comma-Separated Values",
+  "definition": "以逗號分隔欄位的純文字格式，常用來交換表格資料。",
+  "category": [
+   "資料庫",
+   "軟體工程"
+  ],
+  "application_scenarios": [
+   "資料庫課程",
+   "專題實作",
+   "團隊協作"
+  ],
+  "example_sentence": "把查詢結果匯出成 CSV，方便用 Excel 打開。",
+  "related_terms": [],
+  "frequency": "must",
+  "interview_scenarios": [
+   "面試常考題"
+  ]
  }
 ]
